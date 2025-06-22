@@ -27,6 +27,6 @@ today.setHours(0, 0, 0, 0);
     description: config.description,
     site: context.site,
     items: items.sort((a, b) => new Date(b.pubDate) - new Date(a.pubDate)),
-    customData: `<language>en-us</language>`,
+    customData: `<language>es-mx</language>`,
   });
 }
