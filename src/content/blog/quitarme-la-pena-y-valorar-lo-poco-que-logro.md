@@ -37,7 +37,7 @@ Pero sí logré algo: **subí esto** 👉 [Jugar Rünoma – base 0 en itch.io](
     style="max-width: 100%; border-radius: 8px;" />
 </div>
 
-Una build mínima. Un trozo de sistema base. El último aliento de pasión de hace unos meses, cuando creí que en dos más, el nivel uno estaría completo.
+Una build mínima. Un trozo de sistema base. El último aliento de pasión de hace unos meses, cuando creí que en dos o tres más, el nivel uno estaría completo.
 
 ---
 

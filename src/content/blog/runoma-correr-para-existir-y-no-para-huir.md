@@ -50,10 +50,18 @@ Quiero prometer **verdad** —aunque venga en 256 × 256 píxeles.
 - **Compra final:** cuando Rünoma aterrice en la tienda, que no se sienta solo.  
 - **Assets, no anuncios:** prefiero vender packs estéticos antes que saturar de microtransacciones.
 
-<script type='text/javascript' src='https://storage.ko-fi.com/cdn/widget/Widget_2.js'></script><script type='text/javascript'>kofiwidget2.init('Support me on Ko-fi', '#72a4f2', 'F2F71GU4TO');kofiwidget2.draw();</script> 
+<div class="kofi-button-container flex justify-start">
+      <script
+        type="text/javascript"
+        src="https://storage.ko-fi.com/cdn/widget/Widget_2.js"></script><script
+        type="text/javascript"
+      >
+        kofiwidget2.init("Invítame un café", "#72a4f2", "F2F71GU4TO");
+        kofiwidget2.draw();
+      </script>
+    </div>
 
 <a href="patreon.com/bipoxugames">Patreon</a>
-
 
 ## Última línea (por ahora)
 

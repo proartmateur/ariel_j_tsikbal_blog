@@ -2,50 +2,63 @@
 
 ---
 
-<section id="hero" class="hero-section">
-    <div class="hero-content">
-        <h1>RÜNOMA: UN RUNNER PIXEL-ART PARA ENFRENTAR TUS SOMBRAS</h1>
+<section class="hero flex">
+  <div class="hero-inner">
+    <h1 class="!text-purple-400">RÜNOMA</h1>
+    <h2 class="subtitle">Un runner pixel‑art para enfrentar tus sombras</h2>
 
-        <p>
-            Estoy construyendo este juego desde mis propias cicatrices
-            emocionales.<br />
-            Crudo, poético y humano.<br />
-            Aquí no prometo diversión trivial,<br />
-            sino un espacio para sentir, saltar y sanar.
-        </p>
+    <p class="lead">
+      Este juego nace desde mis propias cicatrices emocionales.  
+      Crudo, poético y humano.  
+      No prometo diversión trivial:  
+      esto es un espacio para sentir, saltar y sanar.
+    </p>
 
-        <p class="quote">
-            Aquí no hay power-ups.<br />
-            Solo heridas, saltos… y un poco de esperanza.
-        </p>
+    <p class="quote">
+      Aquí no hay power-ups.  
+      Solo heridas, saltos… y un poco de esperanza.
+    </p>
 
-        <div class="hero-buttons flex flex-col md:flex-row md:justify-around">
-            <a
-                href="https://proartmateur.itch.io/runoma-base-0"
-                class="flex bg-purple-950 !text-white !mb-6 !p-3 md:!px-6 justify-center rounded-lg">Jugar el prototipo 💔</a
-            >
-            <a href="https://ko-fi.com/TU_USUARIO" class="btn-secondary !mb-6 md:!px-6 !p-3 justify-center rounded-lg">
-                >Apóyame en Ko-fi ☕</a
-            >
-        </div>
-
-        <p class="hero-note">
-            ¿Sueñas con crear tu primer juego? Tal vez correr conmigo te inspire
-            a intentarlo.<br />
-            Versión Pre-Alpha • Build mínima pero cargada de intención 💜
-        </p>
+    <div class="hero-buttons">
+      <a href="https://proartmateur.itch.io/runoma-base-0" target="_blank" class="btn btn-primary">Jugar el prototipo 💔</a>
+      <a href="https://ko-fi.com/bipoxugames" target="_blank" class="btn btn-secondary">Apóyame en Ko-fi ☕</a>
     </div>
+
+    <p class="microcopy">
+      ¿Sueñas con hacer tu primer juego? Tal vez correr conmigo te inspire a intentarlo.
+    </p>
+
+    <span class="badge">Versión Pre‑Alpha • Build mínima pero cargada de intención 💜</span>
+  </div>
+  
 </section>
+
 
 <style>
     .hero {
-  background: #1f1b1c; /* o imagen/fondo texturizado suave */
+  position: relative; /* Asegura el contexto para ::before */
+  background: #1f1b1c;
+  background-image: url('https://res.cloudinary.com/dyrfdydba/image/upload/v1750583628/bg_np0spz.webp');
+  background-size: cover;
   color: #f3f3f3;
-  padding: 4rem 1rem;
+  padding: 3rem 1.5rem;
   text-align: center;
+  border-radius: 16px;
+  overflow: hidden; /* Esto es correcto */
 }
-
-.hero-inner {
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  width: 100%; height: 100%;
+  background: rgba(12, 0, 32, 0.85); /* Ajusta opacidad/color */
+  border-radius: 16px; /* Igual que el padre */
+  z-index: 0;
+  pointer-events: none; /* Por si acaso */
+}
+.hero-inner {   
+  position: relative;
+  z-index: 1;
   max-width: 720px;
   margin: auto;
 }
@@ -71,17 +84,38 @@
 }
 
 .hero .quote {
+  white-space: pre-wrap;
   font-style: italic;
-  color: #e0d1ff;
-  margin-bottom: 2rem;
+  color: #b99eff;
 }
 
-.hero-buttons {
+
+/*.hero-buttons {
   display: flex;
   gap: 1rem;
   justify-content: center;
   flex-wrap: wrap;
   margin-bottom: 1.2rem;
+}*/
+.hero-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+@media (min-width: 640px) {
+  .hero-buttons {
+    flex-direction: row;
+    justify-content: center;
+  }
+}
+
+
+.hero p,
+.hero .quote {
+  margin-bottom: 1.25rem;
+  line-height: 1.6;
 }
 
 .btn {
@@ -105,6 +139,14 @@
 
 .btn:hover {
   transform: translateY(-2px);
+}
+
+.btn-primary:hover {
+  background: #9f42f5;
+  transform: translateY(-2px);
+}
+.btn-secondary:hover {
+  background: #555;
 }
 
 .microcopy {
