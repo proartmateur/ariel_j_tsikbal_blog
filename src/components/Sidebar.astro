@@ -51,7 +51,7 @@ const categories = [...new Set(allPosts.flatMap(post => post.frontmatter.categor
   <!-- Recent Posts Section -->
   {recentPosts.length > 0 && (
     <section class="recent-posts">
-      <h3 class="section-title">Recent Posts</h3>
+      <h3 class="section-title">Lo más nuevo</h3>
       <ul class="post-list">
         {recentPosts.map(post => (
           <li class="post-item">
@@ -74,11 +74,11 @@ const categories = [...new Set(allPosts.flatMap(post => post.frontmatter.categor
   <!-- Categories Section -->
   {categories.length > 0 && (
     <section class="categories">
-      <h3 class="section-title">Categories</h3>
+      <h3 class="section-title">Categorías</h3>
       <ul class="category-list">
         {categories.map(category => (
           <li class="category-item">
-            <a href={`/categories/${category.toLowerCase()}`} class="category-link">
+            <a href={`/categories/${category.toLowerCase().replaceAll(' ','-')}`} class="category-link">
               {category}
             </a>
           </li>

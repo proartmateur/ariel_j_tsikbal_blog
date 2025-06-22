@@ -39,7 +39,7 @@ const sortedCategories = Object.entries(categoryMap)
     <header class="page-header">
       <h1 class="page-title">Categories</h1>
       <p class="page-description">
-        Browse articles organized by category. Click on any category to see related posts.
+        Explora todas las categorías de artículos disponibles en el blog. Cada categoría contiene una colección de artículos relacionados, organizados para facilitar la navegación y la búsqueda de contenido específico.
       </p>
       <hr class="page-rule" />
     </header>
@@ -50,7 +50,7 @@ const sortedCategories = Object.entries(categoryMap)
           <a href={`/categories/${category.toLowerCase().replace(/[\/\s]+/g, '-')}`} class="category-link">
             <h2 class="category-title">{category}</h2>
             <p class="category-count">
-              {posts.length} article{posts.length === 1 ? '' : 's'}
+              {posts.length} artículo{posts.length === 1 ? '' : 's'}
             </p>
           </a>
         </div>

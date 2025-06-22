@@ -72,7 +72,7 @@ const { base = '' } = Astro.site ? { base: import.meta.env.BASE_URL } : { base: 
 <div class="search-overlay" id="search-overlay">
   <div class="search-container">
     <div class="search-header">
-      <input type="text" class="search-input" id="search-input" placeholder="Search articles..." autocomplete="off">
+      <input type="text" class="search-input" id="search-input" placeholder="Buscar artículos..." autocomplete="off">
       <button class="search-close" id="search-close" aria-label="Close search">
         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
           <line x1="18" y1="6" x2="6" y2="18" stroke="currentColor" stroke-width="2"/>
@@ -133,8 +133,9 @@ const { base = '' } = Astro.site ? { base: import.meta.env.BASE_URL } : { base: 
 
   async function initSearch() {
     try {
-      const response = await fetch('/volks-typo/search.json');
+      const response = await fetch('/search.json');
       searchData = await response.json();
+
     } catch (error) {
       console.error('Failed to load search data:', error);
     }
@@ -197,7 +198,7 @@ const { base = '' } = Astro.site ? { base: import.meta.env.BASE_URL } : { base: 
     if (results.length === 0) {
       searchResults.innerHTML = `
         <div class="search-no-results">
-          <p>No articles found for "${query}"</p>
+          <p>No se encontraron artículos para "${query}"</p>
         </div>
       `;
       return;
@@ -206,9 +207,9 @@ const { base = '' } = Astro.site ? { base: import.meta.env.BASE_URL } : { base: 
     const resultsHTML = results.map(post => `
       <article class="search-result">
         <h3 class="search-result-title">
-          <a href="/volks-typo${post.url}">${post.title}</a>
+          <a href="/blog/${post.url.split("/").pop()}">${post.title}</a>
         </h3>
-        <time class="search-result-date">${new Date(post.date).toLocaleDateString('en-US', {
+        <time class="search-result-date">${new Date(post.date + 'T12:00:00' ).toLocaleDateString('es-MX', {
           year: 'numeric',
           month: 'long',
           day: 'numeric'

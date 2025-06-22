@@ -1,9 +1,24 @@
 [
   {
-    "title": "Sample Blog Post",
-    "url": "/blog/sample-post",
-    "date": "2024-01-15",
-    "excerpt": "This is a sample blog post to demonstrate the theme's capabilities.",
-    "categories": ["Design", "Web Development"]
+    "title": "Quitarme la pena y valorar lo poco que logro",
+    "url": "/src/content/blog/quitarme-la-pena-y-valorar-lo-poco-que-logro",
+    "date": "2025-06-22",
+    "excerpt": "Este no es un nivel. No es una demo jugable. Es una herida abierta en forma de prototipo… y es un logro.",
+    "categories": [
+      "DevLog",
+      "Emotional Design",
+      "Gameplay",
+      "pico-8"
+    ]
+  },
+  {
+    "title": "Rünoma: Correr para existir (y no para huir)",
+    "url": "/src/content/blog/runoma-correr-para-existir-y-no-para-huir",
+    "date": "2025-06-21",
+    "excerpt": "Rünoma no pretende salvar al mundo; pretende recordarme por qué sigo respirando.",
+    "categories": [
+      "DevLog",
+      "Emotional Design"
+    ]
   }
 ]
