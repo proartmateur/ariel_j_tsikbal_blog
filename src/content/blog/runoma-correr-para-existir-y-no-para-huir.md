@@ -1,6 +1,7 @@
 ---
 title: "Rünoma: Correr para existir (y no para huir)"
 date: "2025-06-21"
+author: "Enrique Nieto Martínez"
 description: "Primer DevLog de Rünoma: un endless runner diseñado como espejo emocional y carta de amor al pixel-art."
 excerpt: "Rünoma no pretende salvar al mundo; pretende recordarme por qué sigo respirando."
 categories: ["DevLog", "Emotional Design"]

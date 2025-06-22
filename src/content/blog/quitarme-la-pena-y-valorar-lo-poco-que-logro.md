@@ -1,5 +1,6 @@
 ---
-title: "Quitarme la pena y valorar lo poco que logro"
+title: "Superando la Pena y Valorando el Logro en el Desarrollo Indie"
+author: "Enrique Nieto Martínez"
 date: "2025-06-22"
 description: "Publicar algo, aunque sea poco, es un acto de amor propio."
 excerpt: "Este no es un nivel. No es una demo jugable. Es una herida abierta en forma de prototipo… y es un logro."

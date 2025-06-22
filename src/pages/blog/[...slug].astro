@@ -23,6 +23,7 @@ const publishedTime = frontmatter.date ? new Date(frontmatter.date).toISOString(
   description={frontmatter.description || frontmatter.excerpt}
   type="article"
   publishedTime={publishedTime}
+  author={frontmatter.author || 'Proartmateur'}
 >
   <article class="blog-post">
     <header class="post-header">
@@ -78,6 +79,8 @@ const publishedTime = frontmatter.date ? new Date(frontmatter.date).toISOString(
     </footer>
   </article>
 </Layout>
+
+
 
 <style>
   .blog-post {

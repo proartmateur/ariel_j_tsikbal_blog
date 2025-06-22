@@ -6,6 +6,7 @@ export interface Props {
   type?: 'website' | 'article';
   publishedTime?: string;
   canonical?: string;
+  author?: string;
 }
 
 import { SITE_TITLE, SITE_DESCRIPTION } from '../config';
@@ -17,6 +18,7 @@ const {
   type = 'website',
   publishedTime,
   canonical,
+  author
 } = Astro.props;
 
 const pageTitle = title === SITE_TITLE ? title : `${title} | ${SITE_TITLE}`;
@@ -26,7 +28,7 @@ const imageURL = new URL(image, Astro.site);
 
 <title>{pageTitle}</title>
 <meta name="description" content={description} />
-<meta name="author" content="Your Name" />
+<meta name="author" content={author} />
 
 <link rel="canonical" href={canonicalURL} />
 
