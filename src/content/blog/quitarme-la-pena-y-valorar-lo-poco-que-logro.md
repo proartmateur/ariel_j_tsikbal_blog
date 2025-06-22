@@ -6,6 +6,7 @@ description: "Publicar algo, aunque sea poco, es un acto de amor propio."
 excerpt: "Este no es un nivel. No es una demo jugable. Es una herida abierta en forma de prototipo… y es un logro."
 categories: ["DevLog", "Emotional Design", "Gameplay", "pico-8"]
 tags: ["Rünoma", "Progreso", "Itch.io", "Burnout", "Primeros Pasos"]
+image: "https://res.cloudinary.com/dyrfdydba/image/upload/v1750626414/quitarme-la-pena-y-valorar-lo-poco-que-logro_iqoou7.webp"
 ---
 
 

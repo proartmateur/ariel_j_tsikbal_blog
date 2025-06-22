@@ -25,9 +25,7 @@ const sortedPosts = allPosts
   <div class="blog-page">
     <header class="blog-header">
       <h1 class="blog-title">Blog</h1>
-      <p class="blog-description">
-        
-      </p>
+      <p class="blog-description"></p>
       <hr class="blog-rule" />
     </header>
 
@@ -36,44 +34,55 @@ const sortedPosts = allPosts
         <div class="posts-list">
           {sortedPosts.map((post) => (
             <article class="post-item">
-              <h2 class="post-title">
-                <a
-                  href={`/blog/${post.file.split("/").pop()?.replace(".md", "")}`}
-                >
-                  {post.frontmatter.title}
-                </a>
-              </h2>
-
-              <div class="post-meta">
-                <time class="post-date" datetime={post.frontmatter.date}>
-                  {new Date(
-                    post.frontmatter.date + "T12:00:00",
-                  ).toLocaleDateString("es-MX", {
-                    year: "numeric",
-                    month: "long",
-                    day: "numeric",
-                  })}
-                </time>
-
-                {post.frontmatter.categories && (
-                  <div class="post-categories">
-                    {post.frontmatter.categories.map((category) => (
-                      <span class="category">{category}</span>
-                    ))}
-                  </div>
-                )}
+              <div class="flex w-auto h-fit overflow-hidden">
+                <img
+                  src={post.frontmatter.image}
+                  alt={`imagen: ${post.frontmatter.title}`}
+                  class="post-image h-full max-h-[256px] w-full object-cover"
+                  loading="lazy"
+                />
               </div>
 
-              {post.frontmatter.excerpt && (
-                <p class="post-excerpt">{post.frontmatter.excerpt}</p>
-              )}
+              <div class="flex flex-col w-full h-full overflow-hidden">
+                <h2 class="post-title">
+                  <a
+                    href={`/blog/${post.file.split("/").pop()?.replace(".md", "")}`}
+                  >
+                    {post.frontmatter.title}
+                  </a>
+                </h2>
 
-              <a
-                href={`/blog/${post.file.split("/").pop()?.replace(".md", "")}`}
-                class="read-more"
-              >
-                Leer Más →
-              </a>
+                <div class="post-meta">
+                  <time class="post-date" datetime={post.frontmatter.date}>
+                    {new Date(
+                      post.frontmatter.date + "T12:00:00",
+                    ).toLocaleDateString("es-MX", {
+                      year: "numeric",
+                      month: "long",
+                      day: "numeric",
+                    })}
+                  </time>
+
+                  {post.frontmatter.categories && (
+                    <div class="post-categories">
+                      {post.frontmatter.categories.map((category) => (
+                        <span class="category">{category}</span>
+                      ))}
+                    </div>
+                  )}
+                </div>
+
+                {post.frontmatter.excerpt && (
+                  <p class="post-excerpt">{post.frontmatter.excerpt}</p>
+                )}
+
+                <a
+                  href={`/blog/${post.file.split("/").pop()?.replace(".md", "")}`}
+                  class="read-more"
+                >
+                  Leer Más →
+                </a>
+              </div>
             </article>
           ))}
         </div>

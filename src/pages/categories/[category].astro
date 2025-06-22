@@ -1,32 +1,40 @@
 ---
-import Layout from '../../components/Layout.astro';
+import Layout from "../../components/Layout.astro";
 
 export async function getStaticPaths() {
-  const allPosts = await Astro.glob('../../content/blog/*.md');
-  
+  const allPosts = await Astro.glob("../../content/blog/*.md");
+
   // Extract all unique categories
   const allCategories = new Set();
-  allPosts.forEach(post => {
+  allPosts.forEach((post) => {
     if (post.frontmatter.categories) {
-      post.frontmatter.categories.forEach(category => {
+      post.frontmatter.categories.forEach((category) => {
         allCategories.add(category);
       });
     }
   });
 
   // Create paths for each category
-  return Array.from(allCategories).map(category => {
-    const categorySlug = category.toLowerCase().replace(/[\/\s]+/g, '-');
-    const postsInCategory = allPosts.filter(post => 
-      post.frontmatter.categories && post.frontmatter.categories.includes(category)
-    ).sort((a, b) => new Date(b.frontmatter.date).getTime() - new Date(a.frontmatter.date).getTime());
+  return Array.from(allCategories).map((category) => {
+    const categorySlug = category.toLowerCase().replace(/[\/\s]+/g, "-");
+    const postsInCategory = allPosts
+      .filter(
+        (post) =>
+          post.frontmatter.categories &&
+          post.frontmatter.categories.includes(category),
+      )
+      .sort(
+        (a, b) =>
+          new Date(b.frontmatter.date).getTime() -
+          new Date(a.frontmatter.date).getTime(),
+      );
 
     return {
       params: { category: categorySlug },
       props: {
         category,
-        posts: postsInCategory
-      }
+        posts: postsInCategory,
+      },
     };
   });
 }
@@ -35,48 +43,70 @@ const { category, posts } = Astro.props;
 const base = import.meta.env.BASE_URL;
 ---
 
-<Layout title={`${category} - Volks-Typo`} description={`All posts in the ${category} category`}>
+<Layout
+  title={`${category} - Volks-Typo`}
+  description={`All posts in the ${category} category`}
+>
   <div class="category-page">
     <header class="page-header">
       <h1 class="page-title">{category}</h1>
       <p class="page-description">
-        {posts.length} article{posts.length === 1 ? '' : 's'} in this category
+        {posts.length} article{posts.length === 1 ? "" : "s"} in this category
       </p>
       <hr class="page-rule" />
     </header>
 
     <div class="posts-list">
-      {posts.map(post => (
-        <article class="post-item">
-          <h2 class="post-title">
-            <a href={`/blog/${post.file.split('/').pop()?.replace('.md', '')}`}>
-              {post.frontmatter.title}
-            </a>
-          </h2>
-          
-          <div class="post-meta">
-            <time class="post-date" datetime={post.frontmatter.date}>
-              {new Date(post.frontmatter.date).toLocaleDateString('en-US', {
-                year: 'numeric',
-                month: 'long',
-                day: 'numeric'
-              })}
-            </time>
-          </div>
-          
-          {post.frontmatter.excerpt && (
-            <p class="post-excerpt">{post.frontmatter.excerpt}</p>
-          )}
-          
-          <a href={`/blog/${post.file.split('/').pop()?.replace('.md', '')}`} class="read-more">
-            Leer Más →
-          </a>
-        </article>
-      ))}
+      {
+        posts.map((post) => (
+          <article class="post-item">
+            <div class="flex w-auto h-fit overflow-hidden">
+              <img
+                src={post.frontmatter.image}
+                alt={`imagen: ${post.frontmatter.title}`}
+                class="post-image h-full max-h-[256px] w-full object-cover"
+                loading="lazy"
+              />
+            </div>
+            <div class="flex flex-col w-full h-full overflow-hidden">
+              <h2 class="post-title">
+                <a
+                  href={`/blog/${post.file.split("/").pop()?.replace(".md", "")}`}
+                >
+                  {post.frontmatter.title}
+                </a>
+              </h2>
+
+              <div class="post-meta">
+                <time class="post-date" datetime={post.frontmatter.date}>
+                  {new Date(post.frontmatter.date).toLocaleDateString("en-US", {
+                    year: "numeric",
+                    month: "long",
+                    day: "numeric",
+                  })}
+                </time>
+              </div>
+
+              {post.frontmatter.excerpt && (
+                <p class="post-excerpt">{post.frontmatter.excerpt}</p>
+              )}
+
+              <a
+                href={`/blog/${post.file.split("/").pop()?.replace(".md", "")}`}
+                class="read-more"
+              >
+                Leer Más →
+              </a>
+            </div>
+          </article>
+        ))
+      }
     </div>
 
     <div class="page-navigation">
-      <a href={`/categories`} class="back-link">← Volver a todas la categorías</a>
+      <a href={`/categories`} class="back-link"
+        >← Volver a todas la categorías</a
+      >
     </div>
   </div>
 </Layout>

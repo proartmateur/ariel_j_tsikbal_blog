@@ -6,6 +6,7 @@ description: "Primer DevLog de Rünoma: un endless runner diseñado como espejo 
 excerpt: "Rünoma no pretende salvar al mundo; pretende recordarme por qué sigo respirando."
 categories: ["DevLog", "Emotional Design"]
 tags: ["Rünoma", "GameDev", "PixelArt", "Autoconocimiento", "Endless Runner"]
+image: "https://res.cloudinary.com/dyrfdydba/image/upload/v1750626414/runoma-correr-para-existir-y-no-para-huir_yfpgkf.webp"
 --- 
 
 Hoy Ciudad de México despierta cubierta de nubes. El frío me acomoda; soy **team invierno** por convicción.  

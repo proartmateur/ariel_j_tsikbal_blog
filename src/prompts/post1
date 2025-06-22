@@ -1,51 +1,138 @@
-runoma-correr-para-existir-y-no-para-huir
+22-06-2025
 
-21/06/2025
+#¿Cómo hacer un videojuego en poco tiempo?
 
-¿Cómo me siento hoy?
+A día de hoy la velocidad que una persona puede tener al momento de crear un videojuego es mucho mayor que 
+a principios de los 2000. Recuerdo que en a mis 15 años los maestros de programación que tuve me decían
+que era cosa de otros países como Estados Unidos, Japón o Europa. Los pocos que me dieron algo de luz
+me recomendaban usar ensamblador o C++ con OpenGL.
 
-Es un hermoso día en la Ciudad de México, nublado, frío y en apariencia gris.
-Soy team frío!
+Recuerdo que otros compañeros de otros grados me enseñaron sus trucos con pascal y ensablador para acceder
+al modo 13h de la tarjeta de video y dibujar píxeles en pantalla y reducir el parpadeo al momento de interactuar.
 
-Sin embargo, algo me atormenta internamente, mi pecho siente una sensación ácida,
-en otro tiempo diría que es un corazón roto, sin embargo ahora es distinto,
-tengo miedo a elegir mi próximo proyecto profesional desde la escacez,
-tengo miedo a vender mis años previos a los 40 por una cantidad que no lo compensará,
-tengo miedo a regresar a las oficinas y perder nuevamente la motivación por la existencia,
-tengo miedo a nunca terminar mi videojuego y morir sintiendo que jamás me di la oportunidad
-de hacer algo valioso y artístico.
+En 2006 blogs como el de NEHE que enseñaban a programar videojuegos en C++ con OpenGL, gamasutra y otros pocos recursos
+eran a lo unico que podía acceder. Motores como Unity no eran opción y Unreal Engine era un sueño lejano.
 
-Me encantaría expresarme mediante código, artes visuales y música, adoro los videojuegos
-aunque aveces me es imposible jugar por falta de tiempo o motivación.
-
-Rünoma es un esfuerzo enorme por no procrastinar haciendo un proyecto personal, algo significativo para mí, rünoma es una carta de humildad luego de años de aprender programación, desarrollarme en diferentes campos de la misma a nivel empresarial y creativo. Rünoma es volver a mis raíces, adoro los juegos en 2D, el pixel art y los retos progresivos. 
-
-Rünoma está lejos de ser la próxima promesa del gaming, no pretendo hacer algo grandioso como en su momento intenté durante mis tiempos universitarios, rünoma es un simple ejercicio de sinceridad y expresión interactiva.
-
-¿Qué deseo lograr con Rünoma?
-
-Tener un videojuego real, jugable y agradable en el mercado, poder expresar al mundo mis sentimientos, reflexiones y emociones, poder sumergirme en mi oscuridad y contar mi experiencia desde una perspectiva muy personal.
-
-¿Qué es hoy por hoy Rünoma?
-
-Es un videojuego endless runner todavía en fase de prototipado. Aún estoy decidiendo las historias de los personajes, todavía estoy ordenando mi vida, mis emociones y construyendo una identidad propia, logré tener solidez profesional, en lo personal, no he terminado de encajar con este mundo, rünoma es un pretexto para seguir adelante, para explorar sin miedo y tratar de documentar este viaje, esta huida en una serie de niveles que no puedo alcanzar a visualizar en este instante, pero que deseo con el alma recorrer y traer a este mundo en formato de videojuego antiguo, como yo, como muchas de mis ideas, como esos juegos que me ayudaron a seguir respirando durante mi infancia cada vez que mis preguntas fueron minimizadas o enterradas en el misterio o la ignorancia.
-
-¿Cómo apoyar Rünoma?
-
-Demostrando curiosidad
-Estar atento o atenta a las noticias
-Explorando tus propias emociones
-Aprendiendo sobre programación conmigo
-Jugando mis prototipos en itch.io
-Donando en patreon
-Comprando mi juego en cuanto salga al mercado
-Comprando algunos assets para no traicionar mi sueño con ads interminables y multiples microtransacciones
+Hoy hay motores, librerías y tecnologías al alcance de todos, de todos los colores y sabores. Pero con tantas opciones
+es más difícil elegir una opción para lograr lo que tenemos en mente.
 
 
-¿Qué pretendo con Rünoma?
+#¿Por dónde comenzar a realizar mi juego?
 
-Aprender más sobre desarrollo de videojuegos
-Enseñar mejor sobre desarrollo de videojuegos
-Construir un producto valioso y construido desde el amor (love first)
-Encontrar autenticidad y honestidad en mí mismo
-Generar un ingreso recurrente que me permita crecer el juego o comenzar un estudio independiente.
+Como todo en tecnología, la mejor respuesta es: depende.
+Depende del tipo de juego que tienes en mente, de la plataforma donde lo quieres lanzar,
+de la audiencia a la que quieres llegar, de tu experiencia previa y de los recursos que tienes.
+
+Será tentador comenzar a crear videojuegos 3D y esperar terminar con un juego AAA en mano luego de algún tiempo.
+Pero desde mi experiencia intentando cumplir este sueño desde un país de habla hispana, con pocos recursos (tiempo, personas y presupuesto),
+lo mejor es comenzar con algo más humilde.
+
+Hace un par de años decidí comenzar esta travesía y ha sido muy accidentada. Si bien mis habilidades de programación 
+son sólidas puesto que he vivido de esta profesión por más de 15 años, la parte de diseño y creación de videojuegos es algo que he aprendido
+con el tiempo y con la práctica. He cometido muchos errores, he perdido mucho tiempo y he aprendido de cada uno de ellos.
+
+Aproveché mi burnout y mi primera experiencia siendo despedido de una empresa para comenzar a crear videojuegos.
+Sin embargo, no he logrado terminar un proyecto que me sienta contento de mostrar al mundo.
+
+La salud mental es un bien que considero más que necesario para poder crear videojuegos. Si no estás bien contigo mismo,
+con tu entorno y con tus recursos, es muy probable que no logres terminar un proyecto. Crear videojuegos implica aprender
+muchas cosas nuevas, afortunadamente una vez que conoces lo esencial, es más noble que el desarrollo fronted que a cada rato
+tiene nuevas tecnologías y frameworks que aprender.
+
+#¿Entonces por dónde comenzar?
+
+Mi consejo es elegir un camino inicial que esté alineado con tus habilidades y recursos actuales.
+En mi caso, al no tener una salud mental optima luego de años de estres laboral, estudio excesivo y una rutina sin espacios para el descanso adecuado y el ocio.
+El arte fue mi ruta de escape, retomé el dibujo y la pintura, comencé a escribir letras para canciones y no solamente beats o pedazos de melodías.
+Pero mi mente brinca de un lado a otro y de repente comencé a programar juegos en lo que ya sabía, pero no me resultó factible.
+En 2012 yo ya usaba Unity y lo usé incluso para hacer un walking simulator para un proyecto laboral.
+
+Sin embargo mi sueño es poder lanzar al mercado mi juego sin tener que pagar licencias costosas o depender 
+de las politicas de una empresa que puede cambiar en cualquier momento, como ya ocurrió con Unity.
+
+Probé Godot y fué maravilloso, por fin tenía un prototipo que podía mostrar a mis amigos y familiares.
+Sin embargo el tiempo que dediqué a crear o modificar assets me hizo perder el rumbo.
+
+comencé a caminar más a mi raíz y a buscar una estética más pixelada, más retro, como los juegos de la famicom con los que crecí.
+Ví tutoriales y documentales y finalmente pagué un curso en línea sobre Pico-8. No me resultó economico pero sentí algo en mi interior
+así que con mucho esfuerzo lo pagué y comencé a aprender.
+
+De inicio me sentí decepcionado, frustrado y un tanto enojado. No le econtraba valor, no podría distribuir mis juegos en Steam o nintendo switch.
+Pero sin darme cuenta, comencé a estructurar mis bases de programación de videojuegos, a pensar fuera de mi zona de confort como desarrollador de software empresarial.
+Pico-8 me enseñó a crear juegos de una manera diferente, a pensar en la jugabilidad y en la experiencia del usuario.
+
+Pasaron unos meses y volví a procrastinar, continué con el dibujo y fui tomando proyectos freelance para seguir existiendo. Los proyectos me volvieron a alejar lentamente de mi sueño.
+
+Entonces por azares del destino, un amigo me recomendó con una amiga que tiene un hijo que sueña con desarrollar videojuegos como carrera.
+Entrevisté al pequeño que entonces tenía 8 años y mi primer aproximación fue mostrarle Scratch, pero no le gustó. El quería tocar código,
+crear algo propio, hacer sus propios sprites y sonidos. Así que le pensé en pico-8. Me sorprendió su cara de emoción al saber que haríamos juegos
+retro. De inicio le hice una tira de materias para formarlo de manera integral, pero no funcionó.
+
+Me recordó a mi manera de aprender, de brincar de un lado a otro, de querer aprenderlo todo al mismo tiempo.
+Entonces comenzamos a aprender desde la curiosidad, desde la emoción de crear algo nuevo. Y sobre la marcha
+fuimos integrando conceptos de programación, de diseño, de arte y de música. A día de hoy vamos por su tercer juego.
+Si bien no son juegos comerciales, si son niveles con toda la dirección de su creador, con un grado de dificultad y que al menos unos minutos de diversión si aseguran.
+
+Más tarde viendo Vlogs en inglés de la game developers conference, me di cuenta que muchos desarrolladores de videojuegos
+comienzan prototipando sus juegos en pico-8, que es una herramienta que les permite crear juegos de manera rápida y sencilla.
+
+Estudié el caso de Celeste, un juego que comenzó como un prototipo en pico-8 y que luego se convirtió en un juego comercial exitoso.
+También seguí la pista del creador de Dead Cells, un juego hecho con Haxe, lengajes que en mi vida había escuchado, pero que luego de un par de años
+de darle la vuelta, cuando lo probé, me sentí muy cómodo con su sintaxis y ecosistema.
+
+Volví a experimentar con C/C++ pero esta vez con Raylib y wow, que bonita experiencia. Enseñando Pico-8 me volví más hábil y descubrí que la manera de gestionar memoria
+que había aprendido, tenía sentido en este nuevo contexto. Pico-8 es simple, limitado y con un enfoque en la jugabilidad, sin embargo, permite ir un poquito más allá y nos va forzando a pensar como
+programadores de videojuegos, a contar nuestras líneas de código, a pensar en la optimización y en un gameplay divertido.
+
+
+#¿Cuál es entonces la mejor ruta para el desarrollador Indie?
+
+No creo que exista respuesta correcta a esta pregunta, sin embargo, como ahora profesor de desarrollo de videojuegos,
+como desarrollador indie y como alguien que ha sufrido el camino de crear videojuegos,
+recomiendo mucho seguir la ruta que he probado ya en más de un alumno con resultados rápidos y satisfactorios.
+
+1. Aprende las bases de programación de videojuegos
+2. Aprende a recortar funcionalidades y a crear prototipos
+3. Aprende lo básico de diseño de videojuegos
+4. Juega, observa y analiza juegos
+5. Elije un motor o framework que te permita crear juegos de manera rápida y sencilla
+6. Crea el juego más simple que puedas imaginar (PONG, 2D Walking simulator, mini plataformer, etc.)
+7. Itera, mejora y comparte tu juego con amigos y familiares
+8. Aprende programación orientada a objetos y patrones de diseño
+9. Crea un juego más complejo, pero no te alejes de lo que ya sabes
+10. Aprende a gestionar tu tiempo y recursos
+
+Estos son los 10 pasos que considero más importantes para comenzar a crear videojuegos de manera efectiva y rápida.
+Sin embargo en el camino te ayudará ir repasando matemáticas básicas, aprender por ejemplo a sumar y restar correctamente usando 
+numeros positivos y negativos, aprender a usar Senos u Cosenos para rotar puntos en un espacio 2D, entender qué es un vector, 
+dominar lo esencial del algebra y la geometría te va a permitir entender cómo hacer que una pelota rebote,
+cómo dar la ilusion de física donde no la hay, cómo hacer que un personaje avance y se desplace en un espacio 2D o 3D.
+
+
+#Hay motores que ya me lo dan todo ¿Porqué aprender las bases de la programación de videojuegos?
+
+Ya vivií la fantasía de tomar un RPG Maker, game maker o un GDevelop y arrancar mi prototipo, sin embargo más temprano que tarde,
+las limitantes de las versiones gratuitas comienzan a incomodar y nos obligan a pensar si vale la pena pagar. Por otro lado, algunas limitaciones
+no desaparecen del todo con una versión de pago.
+
+Opciones como Contruct, Game Maker o RPG Maker son maravillosas opciones para arrancar e incluso para crear obras de culto. 
+Como fue el caso de Undertale y Game Maker. Sin embargo, uno pocas veces se puede permitir el pago de una licencia superior a los $50 USD.
+
+
+#¿Crear un videojuego es una travesía sin final para una persona de LATAM?
+
+Creo y siento que no. Si bien es cierto que las oportunidades son limitadas, la comunidad de desarrolladores de videojuegos en LATAM está creciendo.
+Cada vez hay más escuelas(de paga), cursos en línea y recursos gratuitos para aprender a crear videojuegos.
+En latinoamérica hay talento, hay pasión y hay ganas de crear videojuegos.
+Somos un gran mercado, consumimos videojuegos en diversas plataformas y géneros.
+Así que si tienes un sueño, si quieres crear videojuegos, no te rindas.
+
+#¿Qué sigue para mí?
+Seguiré compartiendo mi viaje, mis aprendizajes y mis errores.
+Me apasiona enseñar y ayudar a otros a crear videojuegos. Y en el camino, aun si parece que no avanzo, sigo aprendiendo y creciendo como desarrollador.
+Así que si quieres seguir mi viaje, te invito a que me sigas en mis redes sociales, en mi canal de YouTube y en mi blog.
+Invitame un café en ko-fi si tienes el recurso, si no lo tienes, sueña, crea y aprende.
+
+Nos vemos en el próximo post.
+
+del-burnout-al-prototipo-lo-que-aprendi-intentando-hacer-un-juego-solo
