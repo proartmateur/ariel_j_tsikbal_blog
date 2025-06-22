@@ -1,6 +1,6 @@
 ---
 import Layout from "../components/Layout.astro";
-
+import Hero from "../components/molecules/Hero.astro";
 const today = new Date();
 today.setHours(0, 0, 0, 0);
 
@@ -29,7 +29,7 @@ const sortedPosts = recentPosts
   showSidebar={false}
 >
   <div class="landing-page">
-    <!-- Hero Section -->
+    <!-- Hero Section --
     <section class="hero">
       <div class="hero-content">
         <h1 class="hero-title">Rünoma Devlog</h1>
@@ -44,10 +44,11 @@ const sortedPosts = recentPosts
         <hr class="hero-rule" />
         <div class="hero-actions">
           <a href="https://proartmateur.itch.io/runoma-base-0" class="btn btn-primary">Jugar Demo</a>
-          <!-- <a href="#installation" class="btn btn-secondary">Get Started</a> -->
+          
         </div>
       </div>
-    </section>
+    </section>-->
+    <Hero />
 
     <!-- Demo Section -->
     <section class="demo-section" id="demo">
