@@ -1,5 +1,5 @@
 /* Volks-Typo Global Styles */
-
+@import "tailwindcss";
 /* Color Variables */
 :root {
   /* Monotone Palette */

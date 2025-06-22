@@ -114,3 +114,10 @@ The theme is deployed using GitHub Pages with automated deployment via GitHub Ac
 - Share on social media once approved!
 
 Good luck with your submission! 🚀
+
+
+
+dns1.p03.nsone.net
+dns2.p03.nsone.net
+dns3.p03.nsone.net
+dns4.p03.nsone.net
