@@ -24,10 +24,10 @@
   --color-accent: var(--color-accent-red);
   
   /* Typography */
-  --font-heading-primary: 'Oswald', sans-serif;
+  --font-heading-primary: 'Roboto Condensed', sans-serif;
   --font-heading-secondary: 'Roboto Condensed', sans-serif;
   --font-body: 'Work Sans', sans-serif;
-  --font-mono: 'JetBrains Mono', monospace;
+  /*--font-mono: 'JetBrains Mono', monospace;*/
   
   /* Layout */
   --grid-unit: 8px;
