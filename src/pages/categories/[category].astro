@@ -51,7 +51,7 @@ const base = import.meta.env.BASE_URL;
     <header class="page-header">
       <h1 class="page-title">{category}</h1>
       <p class="page-description">
-        {posts.length} article{posts.length === 1 ? "" : "s"} in this category
+        {posts.length} artículos{posts.length === 1 ? "" : "s"} en esta categoría.
       </p>
       <hr class="page-rule" />
     </header>
@@ -79,7 +79,7 @@ const base = import.meta.env.BASE_URL;
 
               <div class="post-meta">
                 <time class="post-date" datetime={post.frontmatter.date}>
-                  {new Date(post.frontmatter.date).toLocaleDateString("en-US", {
+                  {new Date(post.frontmatter.date).toLocaleDateString("es-MX", {
                     year: "numeric",
                     month: "long",
                     day: "numeric",

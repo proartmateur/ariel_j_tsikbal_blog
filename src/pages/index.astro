@@ -62,7 +62,7 @@ const sortedPosts = recentPosts
           sortedPosts.length > 0 && (
             <div class="demo-posts">
               {sortedPosts.map((post) => (
-                <article class="demo-post-card flex gap-6">
+                <article class="demo-post-card flex flex-col md:flex-row gap-6">
                   <div class="flex w-auto h-fit overflow-hidden">
                     <img
                       src={post.frontmatter.image}
