@@ -11,6 +11,7 @@ export interface SiteConfig {
     twitter?: string;
     instagram?: string;
     linkedin?: string;
+    itchio?: string;
     email?: string;
   };
   siteUrl: string;
@@ -25,10 +26,11 @@ export const config: SiteConfig = {
     // avatar: "/images/avatar.jpg" // Uncomment and add your avatar image to public/images/
   },
   social: {
-    github: "https://github.com/proartmateur",
-    twitter: "https://twitter.com/ennimandroid",
+    //github: "https://github.com/proartmateur",
+    twitter: "https://twitter.com/bipoxugames",
     linkedin: "https://linkedin.com/in/enrique-nieto-martinez-b850b59a",
-    email: "enrique.nieto@enrique-nieto.com"
+    itchio: "https://proartmateur.itch.io",
+    email: "enrique.nieto@enrique-nieto.com",
   },
   siteUrl: "https://runoma.enrique-nieto.com"
 };

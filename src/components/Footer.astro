@@ -1,5 +1,6 @@
 ---
 import { config } from '../config';
+import ItchIcon from './icons/ItchIcon.astro';
 
 const currentYear = new Date().getFullYear();
 ---
@@ -25,6 +26,14 @@ const currentYear = new Date().getFullYear();
         </a>
       )}
       
+      {config.social.itchio && (
+        <a href={config.social.itchio} target="_blank" rel="noopener" aria-label="GitHub" class="social-link">
+          <div class="flex w-[24px] h-[24px] items-center justify-center">
+            <ItchIcon />
+          </div>
+        </a>
+      )}
+
       {config.social.twitter && (
         <a href={config.social.twitter} target="_blank" rel="noopener" aria-label="Twitter/X" class="social-link">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
