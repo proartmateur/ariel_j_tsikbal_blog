@@ -1,0 +1,22 @@
+Actúa como un editor profesional y escritor experto en estilo editorial, emocional, poético y reflexivo. Quiero que tomes el siguiente texto que escribí como borrador personal, emocional y crudo —puede contener ideas inconexas o pensamientos íntimos— y lo transformes en un artículo de blog bien estructurado.
+
+El estilo debe ser:
+- Profesional pero cálido, como una columna personal bien escrita.
+- Poético pero no cursi.
+- Reflexivo y profundo, sin perder claridad.
+- Cercano y honesto, sin sobreexplicaciones.
+- Informativo si el texto lo permite (ej. desarrollo de un videojuego).
+- Apto para publicarse en un blog como DevLog (diario de desarrollo).
+
+Organiza el texto en secciones claras, usa títulos y subtítulos (`#`, `##`, etc.) en formato Markdown. Si encuentras frases potentes, puedes usarlas como citas con `>`. No inventes cosas que yo no haya dicho, pero puedes reordenar, clarificar, combinar ideas o enriquecer el tono si lo consideras necesario para lograr una mejor lectura.
+
+Agrega al principio del texto un bloque `---` con:
+- `title`: Un título evocador.
+- `date`: Fecha de hoy.
+- `description`: Una breve descripción para SEO.
+- `excerpt`: Una frase atractiva que resuma el espíritu del texto.
+- `categories`: Usa ["DevLog", "Emotional Design"] si aplica.
+- `tags`: Usa hasta 5 relevantes a lo que escribí (ej. ["Runoma", "GameDev", "Autoconocimiento"]).
+
+Ahora, aquí está mi texto crudo:
+[TU TEXTO AQUÍ]

@@ -1,27 +1,50 @@
 ---
-import Layout from '../components/Layout.astro';
+import Layout from "../components/Layout.astro";
 
-const recentPosts = await Astro.glob('./blog/*.md');
+const today = new Date();
+today.setHours(0, 0, 0, 0);
+
+const recentPosts = await Astro.glob("../content/blog/*.md");
 const sortedPosts = recentPosts
-  .sort((a, b) => new Date(b.frontmatter.date).getTime() - new Date(a.frontmatter.date).getTime())
-  .slice(0, 3);
+  .filter((post) => {
+    const postDate = new Date(post.frontmatter.date);
+    postDate.setHours(0, 0, 0, 0);
+    return postDate <= today;
+  })
+  .sort(
+    (a, b) =>
+      new Date(b.frontmatter.date).getTime() -
+      new Date(a.frontmatter.date).getTime(),
+  )
+  .slice(0, 3)
+  .map((post) => ({
+    ...post,
+    url: `/blog/${post.file.split("/").pop()?.replace(".md", "")}`,
+  }));
 ---
 
-<Layout title="Volks-Typo: Bauhaus Meets Monumental Design" description="An Astro blog theme exploring the aesthetic tension between Bauhaus modernism and WW2-era monumental design. Where functionalism meets grandeur in dissonant harmony." showSidebar={false}>
+<Layout
+  title="Rünoma: Devlog"
+  description="Buscando cumplir el sueño de desarrollar un videojuego."
+  showSidebar={false}
+>
   <div class="landing-page">
     <!-- Hero Section -->
     <section class="hero">
       <div class="hero-content">
-        <h1 class="hero-title">Volks-Typo</h1>
-        <p class="hero-subtitle">Bauhaus Meets Monumental</p>
+        <h1 class="hero-title">Rünoma Devlog</h1>
+        <p class="hero-subtitle">Buscando cumplir un sueño</p>
         <p class="hero-description">
-          An aesthetic exploration where Bauhaus functionalism collides with 
-          monumental grandeur. Form follows function, with a twist.
+          Mi razón para aprender programación, fue desarrollar un videojuego.
+        </p>
+        <p class="hero-description">
+          Han pasado muchos años desde aquel día de secundaria, hoy estoy
+          honrrando esa promesa.
         </p>
         <hr class="hero-rule" />
         <div class="hero-actions">
-          <a href="#demo" class="btn btn-primary">View Demo</a>
-          <a href="#installation" class="btn btn-secondary">Get Started</a>
+          <a href="#demo" class="btn btn-primary">Jugar Demo</a>
+          <!-- <a href="#installation" class="btn btn-secondary">Get Started</a> -->
         </div>
       </div>
     </section>
@@ -29,52 +52,58 @@ const sortedPosts = recentPosts
     <!-- Demo Section -->
     <section class="demo-section" id="demo">
       <div class="container">
-        <h2 class="section-title">Live Demo</h2>
+        <h2 class="section-title">Rünoma Classic</h2>
         <p class="demo-description">
-          See the theme in action with sample blog posts that demonstrate all typography, 
-          layout, and design elements working together in perfect dissonant harmony.
+          La primera version de Rünoma, prototipado en Pico-8.
         </p>
-        
-        {sortedPosts.length > 0 && (
-          <div class="demo-posts">
-            {sortedPosts.map(post => (
-              <article class="demo-post-card">
-                <h3 class="demo-post-title">
-                  <a href={post.url}>{post.frontmatter.title}</a>
-                </h3>
-                
-                <time class="demo-post-date" datetime={post.frontmatter.date}>
-                  {new Date(post.frontmatter.date).toLocaleDateString('en-US', {
-                    year: 'numeric',
-                    month: 'long',
-                    day: 'numeric'
-                  })}
-                </time>
-                
-                {post.frontmatter.excerpt && (
-                  <p class="demo-post-excerpt">{post.frontmatter.excerpt}</p>
-                )}
-                
-                {post.frontmatter.categories && (
-                  <div class="demo-post-categories">
-                    {post.frontmatter.categories.map((category) => (
-                      <span class="demo-category">{category}</span>
-                    ))}
-                  </div>
-                )}
-              </article>
-            ))}
-          </div>
-        )}
-        
+
+        {
+          sortedPosts.length > 0 && (
+            <div class="demo-posts">
+              {sortedPosts.map((post) => (
+                <article class="demo-post-card">
+                  <h3 class="demo-post-title">
+                    <a href={post.url}>{post.frontmatter.title}</a>
+                  </h3>
+
+                  <time class="demo-post-date" datetime={post.frontmatter.date}>
+                    {new Date(post.frontmatter.date + 'T12:00:00').toLocaleDateString(
+                      "es-MX",
+                      {
+                        year: "numeric",
+                        month: "long",
+                        day: "numeric",
+                      },
+                    )}
+                  </time>
+
+                  {post.frontmatter.excerpt && (
+                    <p class="demo-post-excerpt">{post.frontmatter.excerpt}</p>
+                  )}
+
+                  {post.frontmatter.categories && (
+                    <div class="demo-post-categories">
+                      {post.frontmatter.categories.map((category) => (
+                        <span class="demo-category">{category}</span>
+                      ))}
+                    </div>
+                  )}
+                </article>
+              ))}
+            </div>
+          )
+        }
+
         <div class="demo-actions">
-          <a href={`${import.meta.env.BASE_URL}blog`} class="btn btn-primary">View Blog</a>
+          <a href={`${import.meta.env.BASE_URL}blog`} class="btn btn-primary"
+            >View Blog</a
+          >
         </div>
       </div>
     </section>
 
     <!-- Features Section -->
-    <section class="features" id="features">
+    <!-- <section class="features" id="features">
       <div class="container">
         <h2 class="section-title">Design Philosophy</h2>
         <div class="features-grid">
@@ -104,67 +133,7 @@ const sortedPosts = recentPosts
           </div>
         </div>
       </div>
-    </section>
-
-    <!-- Typography Showcase -->
-    <section class="typography-showcase">
-      <div class="container">
-        <h2 class="section-title">Typography</h2>
-        <p class="typography-description">
-          Work Sans provides exceptional readability across all text sizes and contexts
-        </p>
-        
-        <div class="typography-samples">
-          <div class="type-sample">
-            <h1 class="sample-h1">MONUMENTAL TYPE</h1>
-            <p class="type-meta">Cormorant Garamond • 900 Weight • Blood Red</p>
-          </div>
-          
-          <div class="type-sample">
-            <p class="sample-body">Bauhaus-inspired body text in Inter creates perfect readability. Function meets form in every letterform, optimized for modern screens.</p>
-            <p class="type-meta">Inter • 400 Weight • Charcoal Black</p>
-          </div>
-          
-          <div class="type-sample">
-            <code class="sample-code">npm install volks-typo</code>
-            <p class="type-meta">JetBrains Mono • Monospace Code</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Installation Section -->
-    <section class="installation" id="installation">
-      <div class="container">
-        <h2 class="section-title">Quick Start</h2>
-        <div class="install-steps">
-          <div class="step">
-            <h3 class="step-number">01</h3>
-            <div class="step-content">
-              <h4 class="step-title">Clone Repository</h4>
-              <pre class="code-block"><code>git clone https://github.com/yourusername/volks-typo.git
-cd volks-typo</code></pre>
-            </div>
-          </div>
-          
-          <div class="step">
-            <h3 class="step-number">02</h3>
-            <div class="step-content">
-              <h4 class="step-title">Install Dependencies</h4>
-              <pre class="code-block"><code>npm install</code></pre>
-            </div>
-          </div>
-          
-          <div class="step">
-            <h3 class="step-number">03</h3>
-            <div class="step-content">
-              <h4 class="step-title">Start Development</h4>
-              <pre class="code-block"><code>npm run dev</code></pre>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
+    </section> -->
   </div>
 </Layout>
 
@@ -182,7 +151,11 @@ cd volks-typo</code></pre>
   .hero {
     text-align: center;
     padding: calc(var(--grid-unit) * 12) 0 calc(var(--grid-unit) * 8);
-    background: linear-gradient(135deg, var(--color-surface) 0%, var(--color-background) 100%);
+    background: linear-gradient(
+      135deg,
+      var(--color-surface) 0%,
+      var(--color-background) 100%
+    );
   }
 
   .hero-content {
@@ -303,7 +276,9 @@ cd volks-typo</code></pre>
     border-radius: 8px;
     padding: calc(var(--grid-unit) * 4);
     text-align: center;
-    transition: transform 0.3s ease, border-color 0.3s ease;
+    transition:
+      transform 0.3s ease,
+      border-color 0.3s ease;
   }
 
   .feature-card:hover {
@@ -440,7 +415,9 @@ cd volks-typo</code></pre>
     border: 1px solid var(--color-border);
     border-radius: 8px;
     padding: calc(var(--grid-unit) * 3);
-    transition: transform 0.2s ease, border-color 0.2s ease;
+    transition:
+      transform 0.2s ease,
+      border-color 0.2s ease;
   }
 
   .demo-post-card:hover {

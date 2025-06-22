@@ -1,6 +1,6 @@
 ---
 title: "Minimalist Architecture in Digital Design"
-date: "2025-06-04"
+date: "2025-08-04"
 description: "How architectural minimalism shapes modern web interfaces"
 excerpt: "From Mies van der Rohe's 'Less is more' to modern UI design, minimalist architecture continues to influence how we build digital spaces."
 categories: ["Architecture", "Design", "UI/UX"]

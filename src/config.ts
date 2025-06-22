@@ -17,20 +17,20 @@ export interface SiteConfig {
 }
 
 export const config: SiteConfig = {
-  title: "Volks-Typo",
-  description: "A blog exploring the intersection of design, typography, and history",
+  title: "Rünoma Devlog",
+  description: "A blog exploring the intersection of emotions, game design as art and reach dreams",
   author: {
-    name: "Your Name",
-    bio: "Writer, designer, and explorer of aesthetic tensions between past and present.",
+    name: "Enrique Nieto",
+    bio: "Person, designer, software engineer and explorer of internal emotions and dreams.",
     // avatar: "/images/avatar.jpg" // Uncomment and add your avatar image to public/images/
   },
   social: {
-    github: "https://github.com/yourusername",
-    twitter: "https://twitter.com/yourusername",
-    linkedin: "https://linkedin.com/in/yourusername",
-    email: "your.email@example.com"
+    github: "https://github.com/proartmateur",
+    twitter: "https://twitter.com/ennimandroid",
+    linkedin: "https://linkedin.com/in/enrique-nieto-martinez-b850b59a",
+    email: "enrique.nieto@enrique-nieto.com"
   },
-  siteUrl: "https://volks-typo.example.com"
+  siteUrl: "https://runoma.enrique-nieto.com"
 };
 
 // Export constants for SEO component

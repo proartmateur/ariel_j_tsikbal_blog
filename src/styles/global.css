@@ -5,12 +5,14 @@
   /* Monotone Palette */
   --color-white: #ffffff;
   --color-light-gray: #f5f5f5;
-  --color-medium-gray: #888888;
+  --color-medium-gray: #B13BFF;
+  /*--color-medium-gray: #888888;*/
   --color-dark-gray: #333333;
-  --color-black: #000000;
+  --color-black: #090040;
+  --color-yellow: #FFCC00;
   
   /* Accent Color */
-  --color-accent-red: #dc2626;
+  --color-accent-red: #471396;
   
   /* Semantic Colors */
   --color-background: var(--color-white);
