@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://devlog.enrique-nieto.com/sitemap-index.xml
