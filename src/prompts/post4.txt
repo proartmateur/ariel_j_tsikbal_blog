@@ -1,0 +1,207 @@
+04-07-2025
+
+#¿Cómo comenzar a crear videojuegos? Parte 1
+
+Este es el primero de una serie de pequeños tutoriales para comenzar a construir experiencias interactivas.
+
+## ¿Qué vamos a lograr?
+
+En el post previo a este, mencione que para comenzar a desarrollar tu juego es necesario comprender las bases,
+esta primera serie será una introducción al desarrollo de prototipos con pico-8. Sin embargo, dependiendo de la
+aceptación de los primeros 3 tutoriales, me plantearé hacer una versión para diferentes tecnologías como Haxe, Unity, C++ o python.
+
+### ¿Quieres que desarrolle tutoriales para alguna tecnología?
+
+Puedes comentar en twitter, tiktok o mandarme un correo para ir priorizando alguna tecnología.
+
+Luego de este preludio, ahora sí vamos a poner manos a la obra!
+
+## ¿Cuál es el primer concepto por aptender para hacer un videojuego?
+
+Lo fundamental es comprender que los juegos funcionan a partir de ciclos, bucles o loops.
+
+## ¿Qué es un ciclo?
+
+Los ciclos son una serie de pasos que se repiten cada determinado tiempo. En programación podemos 
+usarlos mediante estructuras de control de flujo como for, while o do while, depnendiendo del lenguaje.
+La gran mayoría de motores y librerías de juegos implementan el tipo de ciclo que nos importa comprender
+ya mismo.
+
+> EL GAME LOOP!!
+
+## ¿Qué es el game loop?
+
+El game loop es la columna vertebral de todo videojuego, es un ciclo que tiene unas etapas bien definidas,
+principalmente hay 3 momentos, el inicio, la actualización y la representación o dibujo.
+
+## Inicio
+
+Este momento dentro de la ejecución del juego solamente sucede una vez al abrir el juego.
+Es una etapa fundamental ya que nos permitirá construir el estado inicial, es decir,
+ubicar todos los objetos en su lugar, establecer los valores iniciales de todo el mundo que estamos creando,
+cargar en memoria todo lo que el jugador necesita para experimentar la experiencia del juego.
+
+En este momento del game loop, vamos por ejemplo a posicionar al personaje en el sitio donde queremos
+que aparezca dentro del mundo virtual, vamos a posicionar los objetos recolectables, enemigos,
+vamos a posicionar la cámara con respecto al mapa y al personaje, en caso de estar en niveles más avanzados,
+vamos a cargar desde la persistencia, los datos de la partida desde el último punto de control, etc.
+
+## Actualización
+
+Este es técnicamente el primer paso del loop, es decir esta parte se va a repetir siempre al incio de cada ciclo,
+en este momento del game loop vamos a realizar todos los cálculos que tienen que ver con las reglas de juego,
+por ejemplo, calcular la nueva posición del personaje en caso de que un botón se haya presionado, vamos a leer
+los eventos que el usuario dispara al presionar botones o interactuar con el hardware. 
+
+En este momento también vamos a calcular los efectos de los ataques de los enemigos, las acciones de inteligencia artificial,
+de cómo los enemigos van a atacar, vamos a calcular la detección de colisiones y otras cosas más.
+
+## Representación 
+
+Esta es la etapa en la que seguramente todos al comenzar a programar vamos a dedicar más tiempo,
+es donde mostramos al jugador los efectos de todas sus acciones, todo lo que calculamos en el paso previo.
+
+En este punto vamos a desplegar en pantalla todo lo que deseemos que experimente el usuario. 
+Dependiendo del motor y la manera en la que funcione, será donde lanzaremos sonidos y otros timpos de salidas (outputs)
+
+<img
+    src="https://res.cloudinary.com/dyrfdydba/image/upload/v1750640529/game_loop_1_nqdyqm.webp"
+    alt="diagrama de game loop"
+    loading="lazy"
+>
+
+
+## ¿Cómo crear un gameloop en Pico-8?
+
+Pico-8 ya incluye su propio game loop, es la primer cosa que nos entrega ya pulida y lista para trabajar.
+
+El lenguaje de programación que implementa Pico-8 es una versión simplificada de LUA. 
+En LUA las instrucciones se escriben en idioma inglés. Todos los lenguajes de programación
+tienen palabras que no podemos usar para nombrar cosas creadas por nosotro, a esas palabras las llamaresmo,
+palabras reservadas.
+
+En este primer ejemplo las dos palabras reservadas que vamos a aprender son: **"function"** y **"end"**
+
+La palabra **function** nos permite crear funciones que de momento vamos a entender como bloques de código
+reutilizable que podemos mandar a llamar cuando nosotros necesitemos.
+
+El game loop de Pico-8 se escribe dentro de 3 funciones mágicas que son parte del motor que tiene la consola virtual,
+nosotros vamos a sobreescribir las funciones: _init(), _update() y _draw()
+
+<img
+    src="https://res.cloudinary.com/dyrfdydba/image/upload/v1750642958/gameloop-pico8-2_uz3kxt.webp"
+    alt="diagrama de game loop Pico-8"
+    loading="lazy"
+>
+
+Para comenzar vamos a abrir Pico-8, nos mostrará una pantalla negra con algunas letras.
+Para crear nuestro primer archivo vamos a ejecutar el comando:
+
+```bash
+save game_loop.p8
+```
+
+Esto creará el archivo dentro del que vamos a trabajar. 
+Ahora vamos a editar el código, para ello, dentro de la consoloa de pico-8 vamos a presionar la tecla **Esc**
+Esto abrirá el editor de código, que es de color azúl y magenta.
+
+Dentro de esa interfaz vamos a escribir lo siguiente.
+
+```lua
+
+function _init()
+
+end
+
+function _update()
+
+end
+
+function _draw()
+
+end
+
+```
+
+Con esto ya tenemos las piezas fundamentales para crear nuestro juego.
+
+En el editor de pico-8 deberás tener algo parecido a esto:
+
+<img
+    src="https://res.cloudinary.com/dyrfdydba/image/upload/v1750641259/game_loop_2_tnt7ic.png"
+    alt="Ejemplo de código en Pico-8"
+    loading="lazy"
+>
+
+Para ejecutar nuestro juego vamos a presionar las teclas **"Ctrl" + "R"** en windows o linux y **"Cmd" + "R"**, una alternativa sería
+dalir a la consola presionando "Esc" y luego ejecutar el comando:
+
+```bash
+run game_loop.p8
+```
+
+Pero de momento no vamos a ver que ocurre algo en especial 😥
+
+## Creando el Hola mundo
+
+Hola mundo es el programa más pequeño que podemos hacer en cualquier lenguaje que estemos comenzando a aprender.
+Consiste en escribir en pantalla el texto "Hola mundo"
+
+Ahora aprenderemos una de las funciones que nos entrega pico-8, "cls()"
+
+### cls()
+
+Esta función nos permite borrar lo que esté mostrando la pantalla previo a la ejecución de esta instrucción.
+Es indispensable borrar lo que hay en pantalla para que al actualizar los cálculos de la ilusión de animación
+mostrando el siguiente cuadro (frame).
+
+Esta función afecta a lo que se muestra en pantalla, así que lo ubicaremos en la función _draw() que es la encargada
+de dibujar la escena en pantalla.
+
+### print()
+
+La función print de pico-8 nos permite escribir texto en la pantalla en una posición y de un color que nosotros deseemos.
+
+La sintaxis es:
+
+print(texto: string, posición_X: int,posición_Y: int, color: int )
+
+Explicación de los parámetros:
+
+posición_X: El valor será un número entero entre 0 y 127
+posición_Y: El valor será un número entero entre 0 y 127
+texto: Es una cadena de texto entre comillas "" representa el texto que queremos mostrar
+color: Un número entero entre 0 y 15, son los valores del color indexado de pico 8.
+
+```lua
+print("Hola Mundo!",10,10,7)
+```
+
+En este ejemplo mostramos en pantalla el texto "Hola Mundo!" en la posición 10,10 en color blanco.
+
+
+```lua
+
+function _init()
+
+end
+
+function _update()
+
+end
+
+function _draw()
+    cls()
+    print("Hola Mundo!",10,10,7)
+end
+
+```
+
+<img
+    src="https://res.cloudinary.com/dyrfdydba/image/upload/v1750642644/HolaMundo_whh5wb.png"
+    alt="Resultado Hola Mundo"
+    loading="lazy"
+>
+
+## Referencias
+- Manual de pico-8 https://www.lexaloffle.com/dl/docs/pico-8_manual.html

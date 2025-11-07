@@ -2,11 +2,18 @@
 import Layout from "../../components/Layout.astro";
 
 export async function getStaticPaths() {
-  const allPosts = await Astro.glob("../../content/blog/*.md");
+  const today = new Date();
+today.setHours(0, 0, 0, 0);
+  const allPosts = await Astro.glob("../../content/blog/*.md")
+  const allPostsNow = allPosts.filter((post) => {
+    const postDate = new Date(post.frontmatter.date);
+    postDate.setHours(0, 0, 0, 0);
+    return postDate <= today;
+  });
 
   // Extract all unique categories
   const allCategories = new Set();
-  allPosts.forEach((post) => {
+  allPostsNow.forEach((post) => {
     if (post.frontmatter.categories) {
       post.frontmatter.categories.forEach((category) => {
         allCategories.add(category);
@@ -17,7 +24,7 @@ export async function getStaticPaths() {
   // Create paths for each category
   return Array.from(allCategories).map((category) => {
     const categorySlug = category.toLowerCase().replace(/[\/\s]+/g, "-");
-    const postsInCategory = allPosts
+    const postsInCategory = allPostsNow
       .filter(
         (post) =>
           post.frontmatter.categories &&
@@ -79,7 +86,7 @@ const base = import.meta.env.BASE_URL;
 
               <div class="post-meta">
                 <time class="post-date" datetime={post.frontmatter.date}>
-                  {new Date(post.frontmatter.date).toLocaleDateString("es-MX", {
+                  {new Date(post.frontmatter.date +  'T12:00:00').toLocaleDateString("es-MX", {
                     year: "numeric",
                     month: "long",
                     day: "numeric",

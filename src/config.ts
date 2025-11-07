@@ -12,6 +12,7 @@ export interface SiteConfig {
     instagram?: string;
     linkedin?: string;
     itchio?: string;
+    discord?: string;
     email?: string;
   };
   siteUrl: string;
@@ -30,6 +31,7 @@ export const config: SiteConfig = {
     twitter: "https://twitter.com/bipoxugames",
     linkedin: "https://linkedin.com/in/enrique-nieto-martinez-b850b59a",
     itchio: "https://proartmateur.itch.io",
+    discord: "https://discord.gg/BxEn4mQV",
     email: "enrique.nieto@enrique-nieto.com",
   },
   siteUrl: "https://runoma.enrique-nieto.com"

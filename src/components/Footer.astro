@@ -1,6 +1,7 @@
 ---
 import { config } from "../config";
 import ItchIcon from "./icons/ItchIcon.astro";
+import DiscordIcon from "./icons/DiscordIcon.astro";
 
 const currentYear = new Date().getFullYear();
 ---
@@ -45,12 +46,28 @@ const currentYear = new Date().getFullYear();
       }
 
       {
+        config.social.discord && (
+          <a
+            href={config.social.discord}
+            target="_blank"
+            rel="noopener"
+            aria-label="Discord"
+            class="social-link"
+          >
+            <div class="flex w-[24px] h-[24px] items-center justify-center">
+              <DiscordIcon />
+            </div>
+          </a>
+        )
+      }
+
+      {
         config.social.itchio && (
           <a
             href={config.social.itchio}
             target="_blank"
             rel="noopener"
-            aria-label="GitHub"
+            aria-label="Itch.io"
             class="social-link"
           >
             <div class="flex w-[24px] h-[24px] items-center justify-center">

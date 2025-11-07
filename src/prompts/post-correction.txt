@@ -7,6 +7,9 @@ El estilo debe ser:
 - Cercano y honesto, sin sobreexplicaciones.
 - Informativo si el texto lo permite (ej. desarrollo de un videojuego).
 - Apto para publicarse en un blog como DevLog (diario de desarrollo).
+- Conserva mi estilo de enseñanza
+- En caso de que algo no haya sido claro y requiera mayor explicación, por favor corrigelo
+- Corrige la ortografía y redacción para que la lectura se fluida
 
 Organiza el texto en secciones claras, usa títulos y subtítulos (`#`, `##`, etc.) en formato Markdown. Si encuentras frases potentes, puedes usarlas como citas con `>`. No inventes cosas que yo no haya dicho, pero puedes reordenar, clarificar, combinar ideas o enriquecer el tono si lo consideras necesario para lograr una mejor lectura.
 
